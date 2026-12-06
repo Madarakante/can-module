@@ -1,0 +1,6 @@
+﻿# KiCad local and auto-generated files
+*.lck
+*-backups/
+*.bak
+~$*
+_autosave-*
