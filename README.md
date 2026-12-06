@@ -167,4 +167,4 @@ The biggest takeaway is that CAN is not just a protocol, it is a physical layer 
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
